@@ -1,36 +1,26 @@
 # University Library
 
-Application web de gestion de bibliothèque universitaire : un catalogue public pour les étudiants et une interface d'administration pour gérer les livres.
+A library management app with a public catalogue for students and an admin dashboard for managing books.
 
-> Projet d'apprentissage réalisé en suivant le tutoriel [University Library](https://youtu.be/EZajJGOMWas) de JavaScript Mastery, pour maîtriser la stack Next.js, Drizzle et PostgreSQL. Cette base a ensuite été réutilisée et largement étendue dans [Helpr](https://github.com/hugdesousa/IFT3150).
+Built while following JavaScript Mastery's [University Library tutorial](https://youtu.be/EZajJGOMWas) to learn Next.js, Drizzle and PostgreSQL. I later reused and extended this foundation in [Helpr](https://github.com/hugdesousa/IFT3150).
 
-## Fonctionnalités
+## Features
 
-- Inscription et connexion (NextAuth), avec un parcours d'accueil automatisé par courriel
-- Page d'accueil mettant en avant des livres
-- Fiche détaillée de chaque livre (disponibilité, résumé, vidéo)
-- Profil étudiant
-- Administration : liste des livres et formulaire d'ajout avec téléversement d'images
-- Limitation du débit des requêtes (Upstash Redis)
+- Sign up and sign in, with an automated onboarding email flow
+- Book catalogue and book detail pages
+- Student profile
+- Admin dashboard for listing and adding books, with image uploads
+- Rate limiting
 
-## Technologies
+## Stack
 
-- Next.js 15 (App Router), React, TypeScript
-- Tailwind CSS, shadcn/ui
-- PostgreSQL (Neon) et Drizzle ORM
-- NextAuth
-- Upstash Redis et Workflow (QStash), ImageKit
+Next.js 15, TypeScript, Tailwind CSS, NextAuth, Drizzle ORM, PostgreSQL (Neon), Upstash, ImageKit.
 
-## Lancer le projet
+## Running locally
 
 ```bash
-git clone https://github.com/hugdesousa/university-library.git
-cd university-library
-cp .env.example .env.local   # puis remplir les valeurs
+cp .env.example .env.local   # fill in the values
 npm install
 npm run db:migrate
-npm run seed                 # optionnel : livres de démonstration
 npm run dev
 ```
-
-L'application est servie sur http://localhost:3000.
