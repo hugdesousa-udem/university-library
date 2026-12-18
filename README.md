@@ -2,7 +2,7 @@
 
 Application web de gestion de bibliothèque universitaire : un catalogue public pour les étudiants et une interface d'administration pour gérer les livres.
 
-> Projet d'apprentissage réalisé en suivant le tutoriel [University Library](https://youtu.be/EZajJGOMWas) de JavaScript Mastery, pour maîtriser la stack Next.js, Drizzle et PostgreSQL. Cette base a ensuite été réutilisée et largement étendue dans [Helpr](https://github.com/hugdesousa/helpr).
+> Projet d'apprentissage réalisé en suivant le tutoriel [University Library](https://youtu.be/EZajJGOMWas) de JavaScript Mastery, pour maîtriser la stack Next.js, Drizzle et PostgreSQL. Cette base a ensuite été réutilisée et largement étendue dans [Helpr](https://github.com/hugdesousa/IFT3150).
 
 ## Fonctionnalités
 
